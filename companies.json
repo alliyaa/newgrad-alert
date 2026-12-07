@@ -4,11 +4,11 @@
     "slug": "hudson-river-trading"
   },
   {
-    "name": "General Motors",
-    "slug": "general-motors"
-  },
-  {
     "name": "Optiver",
     "slug": "optiver"
+  },
+  {
+    "name": "Harvey",
+    "slug": "harvey"
   }
 ]
